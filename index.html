@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="./src/style.css">
+    <title>The Library</title>
+  </head>
+  <body>
+    <header>
+      <div class="header-container">
+        <img src="/assets/book.svg" alt="Book icon" >
+
+        <div class="header-text-wrapper">
+          <p id="header-website-name"> 
+            <span>The Library</span>
+          </p>
+
+          <p id="header-text">
+          <span> Discover your next favourite book</span> 
+          </p>
+        </div>
+
+        <div id="switch-color-theme">
+          <button id="switch-color-theme-button"> Switch Color Theme</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="main-content">
+      <div class="main-content-text-wrapper">
+        <h1 id="main-content-title">
+          Discover Your Next Great Read
+        </h1>
+
+        <p id="main-content-subtitle">
+         Search millions of books, build your personal library, and never lose track of what to read next.
+        </p>
+      </div>
+
+     
+      <div class="search-content">
+         <img src="/assets/search.svg" alt="Search icon" class="search-icon" >
+
+          <form action="" method="get" id="search-form">
+            <input type="text" id="search-field" placeholder="Search for books by title or author...">
+            <button type="submit" id="button-search">Search</button>
+          </form>
+        <button id="author-filter-button">Show only matching authors</button>
+
+      </div>
+
+      <div class="result-and-favorites">
+        <div class="result-content"></div>
+
+        <div class="favorit-content">
+          <div class="favourite-icon-and-text">
+            <svg class="heart-icon" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    
+            <path d="M12.6667 9.33333C13.66 8.36 14.6667 7.19333 14.6667 5.66667C14.6667 4.69421 14.2804 3.76158 13.5928 3.07394C12.9051 2.38631 11.9725 2 11 2C9.82671 2 9.00004 2.33333 8.00004 3.33333C7.00004 2.33333 6.17337 2 5.00004 2C4.02758 2 3.09495 2.38631 2.40732 3.07394C1.71968 3.76158 1.33337 4.69421 1.33337 5.66667C1.33337 7.2 2.33337 8.36667 3.33337 9.33333L8.00004 14L12.6667 9.33333Z"
+            stroke="currentColor"
+            stroke-width="1.33333"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            fill="none"/>
+            </svg>
+
+            <div class="favorite-title-and-subtitle-content">
+              <h3 id="title-favorite"><span>Favorites</span></h3>
+              <p id="subtitle-favorite"></p>
+            </div>
+          </div>
+
+          <div class="favorite-list-content"></div>
+        </div>  
+      </div>
+    </main>
+
+  <footer>
+    <div class="footer-content"></div>
+    <p><span id="footer-text">Powered by <span><span id="footer-text-colored">Open Library</span>
+  </footer>
+  
+    <div id="app"></div>
+    <script type="module" src="./src/main.js"></script>
+    
+  </body>
+</html>

@@ -16,11 +16,18 @@ How to build the app
 
 
 Folder structure:
+
 doc - contains the task description
+
 public/assets - contains static assets used in application
+
 src - main source code folder of application
+
 src/api - handles communication with external API
+
 src/components - contains reusable components
+
 src/favorites - logic related to managing favorites books
+
 src/theme - theme configuration
-src/utils - utility functions and helper methods
+

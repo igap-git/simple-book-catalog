@@ -31,4 +31,3 @@ src/favorites - logic related to managing favorites books
 
 src/theme - theme configuration
 
-src/utils - utility functions and helper methods

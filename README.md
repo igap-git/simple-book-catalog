@@ -14,6 +14,8 @@ How to build the app
 
 4. Open browser at: http://localhost:4242/
 
+To build the app for production use: npm run build
+
 
 Folder structure:
 
@@ -31,3 +33,4 @@ src/favorites - logic related to managing favorites books
 
 src/theme - theme configuration
 
+src/utils - utility functions and helper methods
